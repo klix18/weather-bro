@@ -1,0 +1,27 @@
+# Wardrobe inventory. Edit freely. The agent reads this on every run.
+# Categories are open — add what makes sense for you. Use temperature_range
+# in Fahrenheit. Optional `notes` for the agent's reasoning.
+
+tops:
+  - name: "Placeholder white tee"
+    type: "t-shirt"
+    temperature_range: [60, 95]
+    notes: "Add real items here"
+
+bottoms:
+  - name: "Placeholder dark jeans"
+    type: "jeans"
+    temperature_range: [40, 80]
+
+outerwear:
+  - name: "Placeholder rain shell"
+    type: "rain jacket"
+    temperature_range: [40, 70]
+    notes: "For rainy days"
+
+footwear:
+  - name: "Placeholder sneakers"
+    type: "sneakers"
+    weather: ["dry", "light_rain"]
+
+accessories: []

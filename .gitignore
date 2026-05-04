@@ -1,0 +1,15 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+credentials/credentials.json
+credentials/token.json
+state/
+
+.DS_Store
+.idea/
+.vscode/

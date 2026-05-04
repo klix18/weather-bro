@@ -1,0 +1,14 @@
+# Default weekly schedule. Calendar events override this when in conflict.
+# Times are local. Add as much detail as you want — it goes into the prompt.
+
+monday:
+  - time: "placeholder"
+    activity: "placeholder activity"
+    dress_code: "casual"
+
+tuesday: []
+wednesday: []
+thursday: []
+friday: []
+saturday: []
+sunday: []
